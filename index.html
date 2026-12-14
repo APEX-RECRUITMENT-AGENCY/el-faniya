@@ -35,7 +35,7 @@ canvas{height:100%;width:auto;max-width:100%;aspect-ratio:432/612;border-radius:
 #cap{font-weight:700;color:#ffd2b0;min-height:26px;font-size:15px}
 .cta{display:flex;gap:10px;padding-bottom:14px;flex-wrap:wrap;justify-content:center}
 .cta .btn{padding:10px 20px;font-size:15px}
-section{padding:70px 0}
+section{padding-top:80px;padding-bottom:40px;scroll-margin-top:80px}
 h2{font-size:clamp(26px,4vw,38px);font-weight:800;color:var(--bl);text-align:center;margin:0}
 h2+p{text-align:center;color:var(--mut);margin:10px auto 36px;max-width:560px}
 .g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
@@ -46,12 +46,14 @@ h2+p{text-align:center;color:var(--mut);margin:10px auto 36px;max-width:560px}
 .c h3{display:flex;align-items:center;color:var(--bl);font-size:21px;margin:0 0 8px}
 .c p{color:var(--mut);margin:0 0 12px}
 .mo{color:var(--or);font-weight:700}
-.of{padding:26px;position:relative;margin-top:14px}
+.of{padding:26px 20px 0;position:relative;margin-top:14px}
+.offer-card{display:flex;flex-direction:column;justify-content:space-between;height:100%}
 .tag{position:absolute;top:-14px;inset-inline-end:18px;background:var(--or);color:#fff;font-weight:700;font-size:14px;border-radius:99px;padding:3px 16px}
 .of .ic{background:linear-gradient(135deg,#ff8a00,#ff6600);color:#fff;width:60px;height:60px;margin:0 0 12px}
 .dc{background:var(--ohi);border:2px solid var(--obd);border-radius:16px;text-align:center;padding:12px;margin:14px 0}
 .dc small{color:var(--mut);display:block}.dc b{font-size:30px;color:var(--or)}
 .st{color:var(--or);font-size:22px;letter-spacing:2px}
+.offer-card .btn{align-self:flex-end}
 #contact{background:var(--bl);color:#fff}
 #contact h2{color:#fff}#contact h2+p{color:#d5def5}
 .ct{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
@@ -90,8 +92,8 @@ footer{background:#0a1a45;color:#b8c5e6;text-align:center;padding:20px;font-size
 <section id="offers" style="background:var(--card)"><div class="w">
  <h2>عروضنا</h2><p>استفد من عروضنا المميزة</p>
  <div class="g">
-  <div class="c of"><span class="tag">24 ساعة</span><div class="ic">⚡</div><h3 style="font-size:24px">خدمة الطوارئ</h3><p>خدمة إصلاح فورية على مدار 24 ساعة</p><div class="dc"><small>بزيادة 40% على سعر الخدمة</small><b>40%</b></div><a class="btn bb" style="display:block;text-align:center" href="#contact">اطلب الآن</a></div>
-  <div class="c of"><span class="tag">الأكثر طلباً</span><div class="ic">🕒</div><h3 style="font-size:24px">الخدمة السنوية</h3><p>صيانة لجهازين من اختيارك على مدار السنة</p><div class="dc"><small>12,000 جنيه سنوياً</small><b>12,000</b></div><div class="mt-4"><span class="text-medium block mb-2">اختر الجهاز:</span><div class="flex gap-2 flex-wrap justify-center"><label class="chip" style="background: #F1F5F9; color: #1E293B; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem;">ثلاجة</label><label class="chip" style="background: #F1F5F9; color: #1E293B; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem;">غسالة</label><label class="chip" style="background: #F1F5F9; color: #1E293B; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem;">بوتاجاز</label><label class="chip" style="background: #F1F5F9; color: #1E293B; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem;">سخان</label><label class="chip" style="background: #F1F5F9; color: #1E293B; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem;">ميكروويف</label></div></div><a class="btn bb" style="display:block;text-align:center" href="#contact">اطلب الآن</a></div>
+  <div class="c of"><span class="tag">24 ساعة</span><div class="ic">⚡</div><h3 style="font-size:24px;color:#ffffff">خدمة الطوارئ</h3><p style="color:#fff">خدمة إصلاح فورية على مدار 24 ساعة</p><div class="dc"><small>بزيادة 40% على سعر الخدمة</small><b>40%</b></div><a class="btn bb" style="display:block;text-align:center" href="#contact">اطلب الآن</a></div>
+  <div class="c of"><span class="tag">الأكثر طلباً</span><div class="ic">🕒</div><h3 style="font-size:24px;color:#ffffff">الخدمة السنوية</h3><p>صيانة لجهازين من اختيارك على مدار السنة</p><div class="dc"><small>12,000 جنيه سنوياً</small><b>12,000</b></div><div class="mt-4"><span class="text-medium block mb-2">اختر الجهاز:</span><div class="flex gap-2 flex-wrap justify-center"><label class="chip" style="background:var(--ohi);color:var(--mut);padding:6px 12px;border-radius:20px;font-size:0.8rem;border:1px solid var(--bd);">ثلاجة</label><label class="chip" style="background:var(--ohi);color:var(--mut);padding:6px 12px;border-radius:20px;font-size:0.8rem;border:1px solid var(--bd);">غسالة</label><label class="chip" style="background:var(--ohi);color:var(--mut);padding:6px 12px;border-radius:20px;font-size:0.8rem;border:1px solid var(--bd);">بوتاجاز</label><label class="chip" style="background:var(--ohi);color:var(--mut);padding:6px 12px;border-radius:20px;font-size:0.8rem;border:1px solid var(--bd);">سخان</label><label class="chip" style="background:var(--ohi);color:var(--mut);padding:6px 12px;border-radius:20px;font-size:0.8rem;border:1px solid var(--bd);">ميكروويف</label></div></div><a class="btn bb" style="display:block;text-align:center" href="#contact">اطلب الآن</a></div>
  </div>
 </div></section>
 
