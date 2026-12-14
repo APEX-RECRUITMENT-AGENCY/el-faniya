@@ -2,7 +2,12 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>EL_FANIYH - صيانة أجهزة منزلية</title>
+<meta name="description" content="صيانة أجهزة منزلية - EL_FANIYH، خدمة 24 ساعة، صيانة ثلاجات، غسالات، بوتاجازات">
+<meta property="og:title" content="EL_FANIYH - صيانة أجهزة منزلية">
+<meta property="og:description" content="خدمة صيانة منزلية سريعة وموثوقة لأجهزةك">
+<meta property="og:image" content="images/hero-post.webp">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -35,7 +40,7 @@ canvas{height:100%;width:auto;max-width:100%;aspect-ratio:432/612;border-radius:
 #cap{font-weight:700;color:#ffd2b0;min-height:26px;font-size:15px}
 .cta{display:flex;gap:10px;padding-bottom:14px;flex-wrap:wrap;justify-content:center}
 .cta .btn{padding:10px 20px;font-size:15px}
-section{padding-top:80px;padding-bottom:40px;scroll-margin-top:80px}
+section{padding:64px 0}
 h2{font-size:clamp(26px,4vw,38px);font-weight:800;color:var(--bl);text-align:center;margin:0}
 h2+p{text-align:center;color:var(--mut);margin:10px auto 36px;max-width:560px}
 .g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
@@ -46,14 +51,12 @@ h2+p{text-align:center;color:var(--mut);margin:10px auto 36px;max-width:560px}
 .c h3{display:flex;align-items:center;color:var(--bl);font-size:21px;margin:0 0 8px}
 .c p{color:var(--mut);margin:0 0 12px}
 .mo{color:var(--or);font-weight:700}
-.of{padding:26px 20px 0;position:relative;margin-top:14px}
-.offer-card{display:flex;flex-direction:column;justify-content:space-between;height:100%}
+.of{position:relative;margin-top:14px}
 .tag{position:absolute;top:-14px;inset-inline-end:18px;background:var(--or);color:#fff;font-weight:700;font-size:14px;border-radius:99px;padding:3px 16px}
 .of .ic{background:linear-gradient(135deg,#ff8a00,#ff6600);color:#fff;width:60px;height:60px;margin:0 0 12px}
 .dc{background:var(--ohi);border:2px solid var(--obd);border-radius:16px;text-align:center;padding:12px;margin:14px 0}
 .dc small{color:var(--mut);display:block}.dc b{font-size:30px;color:var(--or)}
 .st{color:var(--or);font-size:22px;letter-spacing:2px}
-.offer-card .btn{align-self:flex-end}
 #contact{background:var(--bl);color:#fff}
 #contact h2{color:#fff}#contact h2+p{color:#d5def5}
 .ct{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
@@ -76,24 +79,29 @@ footer{background:#0a1a45;color:#b8c5e6;text-align:center;padding:20px;font-size
  <h1>صيانة موثوقة لأجهزتك المنزلية</h1>
  <p>فنيون محترفون متخصصون في صيانة جميع الأجهزة المنزلية بخدمة سريعة وآمنة وأسعار تنافسية.</p>
  <div class="cv"><canvas id="cv" width="432" height="612"></canvas></div>
- <div id="cap">مرّر للأسفل لتفكيك الغسالة ↓</div>
+ <div id="cap">مرّر الأسفل لتفكيك الغسالة ↓</div>
  <div class="cta"><a class="btn bo" href="#contact">اطلب الخدمة الآن ←</a><a class="btn bl" href="#services">تعرف على خدماتنا</a></div>
 </div></div>
 
 <section id="services"><div class="w">
  <h2>خدماتنا</h2><p>نقدم خدمات صيانة شاملة وموثوقة لجميع الأجهزة المنزلية بأيدي فنيين محترفين</p>
  <div class="g">
-  <div class="c"><img src="images/wash.webp" alt=""><div class="cb"><h3><span class="ic" style="background:#ff6600;color:#fff">🔧</span>صيانة الغسالات</h3><p>خدمات صيانة وإصلاح لجميع أنواع الغسالات الأوتوماتيكية</p><a class="mo" href="#contact">تعرف أكثر ←</a></div></div>
-  <div class="c"><img src="images/fridge.webp" alt=""><div class="cb"><h3><span class="ic" style="background:#1d6bff;color:#fff">💧</span>صيانة الثلاجات</h3><p>إصلاح وصيانة شاملة لجميع أنواع الثلاجات والفريزرات</p><a class="mo" href="#contact">تعرف أكثر ←</a></div></div>
-  <div class="c"><img src="images/oven.webp" alt=""><div class="cb"><h3><span class="ic" style="background:#e11d2e;color:#fff">⚡</span>صيانة الأفران</h3><p>إصلاح وصيانة الأفران الكهربائية والغازية</p><a class="mo" href="#contact">تعرف أكثر ←</a></div></div>
+  <div class="c"><img src="images/wash.webp" alt="صور غسالة أوتوماتيكية"><div class="cb"><h3><span class="ic" style="background:#ff6600;color:#fff">🔧</span>صيانة الغسالات</h3><p>خدمات صيانة وإصلاح لجميع أنواع الغسالات الأوتوماتيكية</p><a class="mo" href="#contact">تعرف أكثر ←</a></div></div>
+  <div class="c"><img src="images/fridge.webp" alt="صور ثلاجة"><div class="cb"><h3><span class="ic" style="background:#1d6bff;color:#fff">💧</span>صيانة الثلاجات</h3><p>إصلاح وصيانة شاملة لجميع أنواع الثلاجات والفريزرات</p><a class="mo" href="#contact">تعرف أكثر ←</a></div></div>
+  <div class="c"><img src="images/oven.webp" alt="صور فرن"><div class="cb"><h3><span class="ic" style="background:#e11d2e;color:#fff">⚡</span>صيانة البوتاجازات والأفران</h3><p>إصلاح وصيانة الأفران الكهربائية والغازية</p><a class="mo" href="#contact">تعرف أكثر ←</a></div></div>
  </div>
 </div></section>
 
 <section id="offers" style="background:var(--card)"><div class="w">
  <h2>عروضنا</h2><p>استفد من عروضنا المميزة</p>
  <div class="g">
-  <div class="c of"><span class="tag">24 ساعة</span><div class="ic">⚡</div><h3 style="font-size:24px;color:#ffffff">خدمة الطوارئ</h3><p style="color:#fff">خدمة إصلاح فورية على مدار 24 ساعة</p><div class="dc"><small>بزيادة 40% على سعر الخدمة</small><b>40%</b></div><a class="btn bb" style="display:block;text-align:center" href="#contact">اطلب الآن</a></div>
-  <div class="c of"><span class="tag">الأكثر طلباً</span><div class="ic">🕒</div><h3 style="font-size:24px;color:#ffffff">الخدمة السنوية</h3><p>صيانة لجهازين من اختيارك على مدار السنة</p><div class="dc"><small>12,000 جنيه سنوياً</small><b>12,000</b></div><div class="mt-4"><span class="text-medium block mb-2">اختر الجهاز:</span><div class="flex gap-2 flex-wrap justify-center"><label class="chip" style="background:var(--ohi);color:var(--mut);padding:6px 12px;border-radius:20px;font-size:0.8rem;border:1px solid var(--bd);">ثلاجة</label><label class="chip" style="background:var(--ohi);color:var(--mut);padding:6px 12px;border-radius:20px;font-size:0.8rem;border:1px solid var(--bd);">غسالة</label><label class="chip" style="background:var(--ohi);color:var(--mut);padding:6px 12px;border-radius:20px;font-size:0.8rem;border:1px solid var(--bd);">بوتاجاز</label><label class="chip" style="background:var(--ohi);color:var(--mut);padding:6px 12px;border-radius:20px;font-size:0.8rem;border:1px solid var(--bd);">سخان</label><label class="chip" style="background:var(--ohi);color:var(--mut);padding:6px 12px;border-radius:20px;font-size:0.8rem;border:1px solid var(--bd);">ميكروويف</label></div></div><a class="btn bb" style="display:block;text-align:center" href="#contact">اطلب الآن</a></div>
+  <div class="c of"><span class="tag">24 ساعة</span><div class="ic">⚡</div><h3 style="font-size:24px">خدمة الطوارئ</h3><p>خدمة إصلاح فورية على مدار 24 ساعة</p><div class="dc"><small style="color:var(--mut)">بزيادة 40% على سعر الخدمة</small><b style="color:#FF6600;font-size:24px">40%</b></div><a class="btn bb" style="display:block;width:100%;padding:12px 0;margin-top:auto" href="#contact">اطلب الآن</a></div>
+  <div class="c of"><span class="tag">الأكثر طلباً</span><div class="ic">🕒</div><h3 style="font-size:24px">الخدمة السنوية</h3><p>صيانة لجهازين من اختيارك على مدار السنة</p><div class="dc"><small>12,000 جنيه سنوياً</small><b style="color:#FF6600;font-size:30px">12,000</b></div><div class="mt-2" style="color:var(--mut)">الاشتراك يُدفع سنوياً</div><div class="mt-4" id="device-chips">
+<label><input type="checkbox" name="device" value="ثلاجة">ثلاجة</label>
+<label><input type="checkbox" name="device" value="غسالة">غسالة</label>
+<label><input type="checkbox" name="device" value="بوتاجاز">بوتاجاز</label>
+<label><input type="checkbox" name="device" value="ميكروويف">ميكروويف</label>
+</div><a class="btn bb" style="display:block;width:100%;padding:12px 0;margin-top:auto" href="#contact">اطلب الآن</a></div>
  </div>
 </div></section>
 
@@ -101,37 +109,49 @@ footer{background:#0a1a45;color:#b8c5e6;text-align:center;padding:20px;font-size
  <h2>تواصل معنا</h2><p>نحن هنا لمساعدتك. اتصل بنا أو أرسل لنا رسالة وسنرد عليك في أسرع وقت</p>
  <div class="ct"><div>
   <h3 style="font-size:26px;margin:0 0 18px">معلومات التواصل</h3>
-  <div class="ci"><div class="ic">📞</div><div><b>الهاتف</b><span dir="ltr">01142414641</span></div></div>
-  <div class="ci"><div class="ic">📱</div><div><b>واتساب</b><span dir="ltr">https://wa.me/201142414641</span></div></div>
+  <div class="ci"><div class="ic">📞</div><div><b>الهاتف</b><span dir="ltr"><a href="tel:01142414641">01142414641</a></span></div></div>
+  <div class="ci"><div class="ic">📱</div><div><b>واتساب</b><span dir="ltr"><a href="https://wa.me/201142414641" target="_blank" rel="noopener">واتساب</a></span></div></div>
   <div class="ci"><div class="ic">📍</div><div><b>العنوان</b><span>شبرا الخيمة، بهتيم، بوابة 4، شارع 12 المتفرع من الشعراوي القديم</span></div></div>
   <div class="ci"><div class="ic">⏰</div><div><b>ساعات العمل</b><span>من 10 صباحاً إلى 8 مساءً، والتواصل في ساعات العمل فقط</span></div></div>
+  <a href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A8%D8%A7%D9%84%D8%A7%D9%87%D9%85%D8%A7%D9%85%2C%20%D8%A8%D9%86%D8%AA%D9%8A%D9%85%2C%20%D9%88%D9%88%D8%A7%D8%B1%D8%B7%204%2C%20%D8%B4%D8%B1%D8%A7%D9%8A%D9%88%D9%8A%2012%20%D9%85%D8%B1%D8%AAفرع%20from%20%D8%B4%D8%B1%D8%A7%D9%88%D9%8A" class="btn" style="margin-top:20px;text-align:center;color:var(--or);width:100%;padding:12px">افتح الخريطة</a>
  </div>
  <div class="fm" id="fm"><h3>أرسل لنا رسالة</h3>
-  <label>الاسم ثلاثي</label><input id="n" placeholder="ثلاث كلمات على الأقل">
-  <label>العنوان</label><input id="e" placeholder="عنوانك">
-  <label>الهاتف</label><input id="p" type="tel" placeholder="01xxxxxxxxx" dir="ltr" style="text-align:right">
-  <label>شكوى من الجهاز</label><textarea id="m" rows="4" placeholder="تفاصيل العطل"></textarea>
-  <div class="grid grid-cols-2 gap-3 mt-3"><label><input type="checkbox" name="device" value="ثلاجة">ثلاجة</label><label><input type="checkbox" name="device" value="غسالة">غسالة</label><label><input type="checkbox" name="device" value="بوتاجاز">بوتاجاز</label><label><input type="checkbox" name="device" value="ميكروويف">ميكروويف</label></div>
-  <input type="text" name="bot-field" style="position: absolute; left: -9999px;">
-  <button class="btn bo" style="width:100%;margin-top:16px" id="sd">إرسال</button>
- </div></div>
-</div></section>
+  <fieldset><legend>نوع الجهاز</legend>
+   <div class="grid grid-cols-2 gap-3 mt-3"><label><input type="checkbox" name="device" value="ثلاجة">ثلاجة</label><label><input type="checkbox" name="device" value="غسالة">غسالة</label><label><input type="checkbox" name="device" value="بوتاجاز">بوتاجاز</label><label><input type="checkbox" name="device" value="ميكروويف">ميكروويف</label></div>
+  </fieldset>
+  <div class="grid grid-cols-2 gap-3 mt-3"><label>الاسم ثلاثي</label><input id="n" placeholder="ثلاث كلمات على الأقل" required>
+   <label>العنوان</label><input id="e" placeholder="عنوانك" required>
+   <label>الهاتف</label><input id="p" type="tel" placeholder="01xxxxxxxxx" inputmode="tel" required>
+   <label>شكوى من الجهاز</label><textarea id="m" rows="4" placeholder="تفاصيل العطل" required></textarea></div>
+  <input type="text" name="bot-field" style="position: absolute; left: -9999px; top: -9999px; opacity: 0;">
+  <button class="btn bo" style="width:100%;padding:14px;margin-top:16px" id="sd">إرسال</button>
+  <div id="success" class="hidden" style="margin-top:16px;color:var(--or);font-weight:700;display:none">وصلتنا رسالتك، هنتواصل معاك في ساعات العمل من 10 ص لـ 8 م</div>
+  </fieldset>
+ </div></section>
 
 <footer>© EL_FANIYH</footer>
 
 <script>
+const C=[0,"الغسالة سليمة وجاهزة للفحص"],[.08,"فك الهيكل الخارجي"],[.3,"فصل الباب والحلة الداخلية"],[.55,"الموتور ولوحة التحكم والأسلاك"],[.9,"كل قطعة تتفحص وتتغير بقطعة أصلية"];
 var F=[];for(var i=1;i<=194;i++)F.push("frames/fr"+String(i).padStart(3,"0")+".webp");
-var nv=document.getElementById("nv");
-document.getElementById("bg").onclick=function(){nv.classList.toggle("o")};
-nv.onclick=function(){nv.classList.remove("o")};
 var cv=document.getElementById("cv"),cx=cv.getContext("2d"),imgs=[],cap=document.getElementById("cap"),cur=-1;
 function draw(i){if(i===cur||!imgs[i]||!imgs[i].complete)return;cur=i;cx.drawImage(imgs[i],0,0,432,612)}
 F.forEach(function(s,i){var im=new Image();im.onload=function(){if(i===0||i===cur)draw(i)};im.src=s;imgs.push(im)});
-var o={f:0};
 function upd(p){var i=Math.round(p*(F.length-1));cur=-1;draw(i);var t="الغسالة سليمة";C.forEach(function(c){if(p>=c[0])t=c[1]});cap.textContent=p<.01?"مرّر الأسفل لتفكيك الغسالة ↓":t}
 if(matchMedia("(prefers-reduced-motion: reduce)").matches){upd(.55)}
 else{gsap.registerPlugin(ScrollTrigger);ScrollTrigger.create({trigger:"#hero",start:"top top",end:function(){return"+="+innerHeight*3.2},pin:true,scrub:.6,onUpdate:function(s){upd(s.progress)}})}
 document.querySelectorAll(".ld").forEach(function(p){var l=p.getTotalLength();gsap.set(p,{strokeDasharray:l,strokeDashoffset:l})});
+
+// Video section
+const VIDEOS=[];if(VIDEOS.length){document.getElementById("videos-section").style.display="block"}
+function playVideo(i){document.querySelectorAll("#video-section .video").forEach(v=>v.pause())}
+document.querySelectorAll(".ld").forEach(function(p){var l=p.getTotalLength();gsap.set(p,{strokeDasharray:l,strokeDashoffset:l})})
+
+// Form handling
+document.getElementById("fm").onsubmit=async function(e){e.preventDefault();var n=document.getElementById("n").value.trim(),eph=document.getElementById("p").value.trim(),dt=document.querySelectorAll('#fm input[name="device"]:checked');var dtText=[];dt.forEach(function(x){dtText.push(x.value);if(dtText.length>2){alert("حد أقصى جهازين");return}});if(!n||!eph||!dtText.length||dtText.length<1){alert("اكمل البيانات");return}var phNum=eph.replace(/\D/g,"");if(phNum.length<10){alert("رقم موبايل صحيح");return}var bot=document.getElementsByName("bot-field")[0];if(bot.value.length>0){alert("اكتشتيال سبام");return}var formData=new FormData();formData.append("fullName",n);formData.append("address",document.getElementById("e").value.trim());formData.append("phone",eph);formData.append("phone2",eph);formData.append("complaint",document.getElementById("m").value.trim());formData.append("deviceType",dtText.join("، "));formData.append("deviceImage","");var success=document.getElementById("success");success.style.display="block";document.getElementById("fm").style.display="none";var waText="اسم: "+n+"، الهاتف: "+eph+"، الشكوى: "+document.getElementById("m").value.trim()+"، الأجهزة: "+dtText.join("، ");window.open("https://wa.me/201142414641?text="+encodeURIComponent(waText),"_blank")}
+
+// Device chips selection logic
+var selectedDevices=[];document.querySelectorAll('#fm input[name="device"]').forEach(function(cb){cb.onchange=function(){selectedDevices=[];document.querySelectorAll('#fm input[name="device"]:checked').forEach(function(c){selectedDevices.push(c.value)});if(selectedDevices.length>2){alert("اختر جهازين فقط");this.checked=false}})}
 </script>
 
 </body>
