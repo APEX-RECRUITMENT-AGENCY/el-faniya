@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EL_FANIYH - صيانة أجهزة منزلية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-lg border-b border-border" style="background: rgba(255, 255, 255, 0.9);">
+    <div class="container" style="padding: 16px 0;">
+      <a href="#" class="flex items-center gap-4">
+        <span class="text-primary font-bold text-lg">EL_FANIYH</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#services" class="text-text-medium">خدماتنا</a>
+        <a href="#offers" class="text-text-medium">العروض</a>
+        <a href="#contact" class="text-text-medium">تواصل معنا</a>
+      </nav>
+      <button class="md:hidden btn btn-primary w-full" onclick="openMenu()">القائمة</button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="fixed top-0 right-0 inset-0 z-40 bg-white hidden" style="display: none;">
+    <div class="relative h-screen w-64 max-w-full bg-white border-l border-border p-8">
+      <button class="absolute top-6 right-6 text-text-medium" onclick="closeMenu()">إغلاق</button>
+      <a href="#services" class="block text-2xl mb-6">خدماتنا</a>
+      <a href="#offers" class="block text-2xl mb-6">العروض</a>
+      <a href="#contact" class="block text-2xl mb-6">تواصل معنا</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen relative">
+    <div class="absolute inset-0">
+      <!-- Background gradient -->
+      <div class="absolute top-0 left-0 right-0 bottom-0" style="background: linear-gradient(135deg, var(--primary), var(--primary-dark));"></div>
+      <canvas id="heroCanvas" class="absolute inset-0 pointer-events-none" style="border-radius: 24px 24px 0 0; box-shadow: 0 -20px 60px rgba(0,0,0,0.3);"></canvas>
+    </div>
+
+    <div class="relative z-10 min-h-screen flex items-center justify-center text-center px-4">
+      <div class="container">
+        <div class="max-w-2xl mx-auto">
+          <span class="inline-block mb-6 px-4 py-2 rounded-full bg-white text-primary text-sm">خدمة صيانة منزلية</span>
+          <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+            صيانة موثوقة لأجهزتك المنزلية
+          </h1>
+          <p class="text-white md:text-xl max-w-2xl mx-auto opacity-90">
+            أسرع خدمة صيانة في شبرا الخيمة والمناطق المجاورة
+          </p>
+          <div class="mt-8 flex gap-4 justify-center">
+            <button class="btn btn-primary px-8">اطلب الخدمة الآن</button>
+            <button class="btn-outline px-8">تعرف على خدماتنا</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video area -->
+    <div class="absolute bottom-0 left-0 right-0" style="background: var(--primary-dark); padding: 40px 0 20px;">
+      <div class="container">
+        <div class="flex justify-center gap-4">
+          <div class="text-center">
+            <span class="text-white text-sm mb-2">الفديو المعروض</span>
+            <span id="frameInfo" class="text-accent font-bold"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section-padding">
+    <div class="container">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="inline-block mb-4 px-4 py-2 rounded-full bg-primary text-white text-sm">خدماتنا</span>
+        <h2 class="text-4xl md:text-5xl font-bold mb-6">90% من الصيانة تتم في المنزل، ولو استلمنا الجهاز بنصلحه كده</h2>
+        <p class="text-text-medium max-w-2xl mx-auto mb-8">نقدم خدمات صيانة شاملة لجميع أنواع الأجهزة المنزلية في منزلك</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- fridge -->
+        <article class="group p-6 rounded-2xl bg-white shadow-lg transition-transform hover:scale-[1.02]" style="border: 1px solid var(--border);">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4" style="margin: 0 auto;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--primary);">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="3" y1="9" x2="21" y2="9"></line>
+              <line x1="9" y1="21" x2="9" y2="9"></line>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">ثلاجات وفريزرات</h3>
+          <p class="text-text-medium">تصليح أعطال الثلاجات والفريزرات بجميع الماركات</p>
+        </article>
+
+        <!-- washing machine -->
+        <article class="group p-6 rounded-2xl bg-white shadow-lg transition-transform hover:scale-[1.02]" style="border: 1px solid var(--border);">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4" style="margin: 0 auto;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--primary);">
+              <path d="M7 21v-2a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v2"></path>
+              <circle cx="20" cy="6" r="2"></circle>
+              <path d="M6 8a5 5 0 0 1 5 5h2a5 5 0 0 1 5 5v2a5 5 0 0 1-5 5H6a5 5 0 0 1-5-5v-2a5 5 0 0 1 5-5z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">غسالات أوتوماتيك</h3>
+          <p class="text-text-medium">خدمة تنظيف وتصليح للغسالات الأوتوماتيك</p>
+        </article>
+
+        <!-- stove -->
+        <article class="group p-6 rounded-2xl bg-white shadow-lg transition-transform hover:scale-[1.02]" style="border: 1px solid var(--border);">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4" style="margin: 0 auto;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--primary);">
+              <path d="M4 7h16"></path>
+              <path d="M4 15h16"></path>
+              <path d="M12 22h2a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2"></path>
+              <path d="M7 12h10"></path>
+              <path d="M15 12h4"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">بوتاجازات وأفران</h3>
+          <p class="text-text-medium">إصلاح أعطال البوتاجازات والأفران المنزلية</p>
+        </article>
+
+        <!-- heater -->
+        <article class="group p-6 rounded-2xl bg-white shadow-lg transition-transform hover:scale-[1.02]" style="border: 1px solid var(--border);">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4" style="margin: 0 auto;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--primary);">
+              <path d="M3.5 9.5c0-.6.4-1 1-1h4c.6 0 1 .4 1 1v.5c0 .6-.4 1-1 1h-4c-.6 0-1-.4-1-1v-5zM7 3h2v14H7V3zm4 0h2v14H7V3zm4 0h1a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-1v-5zm-6.5 5.5c0 .82.66 1.5 1.5 1.5s.82-.66 1.5-1.5-.82-1.5-1.5-1.5-1.5.66-1.5 1.5z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">سخانات</h3>
+          <p class="text-text-medium">تصليح وصيانة جميع أنواع السخانات</p>
+        </article>
+
+        <!-- microwave -->
+        <article class="group p-6 rounded-2xl bg-white shadow-lg transition-transform hover:scale-[1.02]" style="border: 1px solid var(--border);">
+          <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4" style="margin: 0 auto;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--primary);">
+              <path d="M6 8h12"></path>
+              <path d="M6 12h4a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2z"></path>
+              <path d="M2 9h4"></path>
+              <path d="M2 15h10"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold mb-2">ميكروويف</h3>
+          <p class="text-text-medium">إصلاح الميكروويف وأعطال التشغيل</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers Section -->
+  <section id="offers" class="section-padding" style="background: var(--bg-white);">
+    <div class="container">
+      <!-- Offers overlay -->
+      <div class="max-w-4xl mx-auto text-center mb-12">
+        <span class="inline-block mb-4 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm">العروض الخاصة</span>
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">90% من الصيانة تتم في المنزل، ولو استلمنا الجهاز بنصلحه كده</h2>
+        <p class="text-text-medium max-w-2xl mx-auto">عروض خاصة لجميع عملائنا الكرام</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Emergency offer -->
+        <article class="group p-6 rounded-2xl bg-white shadow-lg transform hover:translate-y-[-4px] transition-transform duration-300 border border-border" style="border: 1px solid var(--border);">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0" style="background: #FEF3C7; color: #D97706;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: #D97706;">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 19 12 12 18"></polyline>
+              </svg>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-xl font-bold mb-2">خدمة الطوارئ</h3>
+              <p class="text-text-medium mb-4">خدمة فورية على مدار 24 ساعة</p>
+              <div class="flex items-center gap-2">
+                <span class="badge badge-emergency">24 ساعة</span>
+              </div>
+            </div>
+          </div>
+          <div class="mt-6 pt-6 border-t border-border">
+            <p class="text-primary font-bold text-lg">بزيادة 40% على سعر الخدمة</p>
+            <p class="text-text-small text-text-medium mt-1">زيادة عن سعر الخدمة الأساسية</p>
+          </div>
+          <button class="btn btn-primary w-full mt-4">اطلب الآن</button>
+        </article>
+
+        <!-- Annual offer -->
+        <article class="group p-6 rounded-2xl bg-white shadow-lg transform hover:translate-y-[-4px] transition-transform duration-300 border border-border" style="border: 1px solid var(--border);">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0" style="background: #E0F2FE; color: #0891B2;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: #0891B2;">
+                <path d="M12 2v4l7 5-7 5v-4"></path>
+                <path d="M12 22v-4l7-5-7-5v4"></path>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </div>
+            <div class="flex-1">
+              <h3 class="text-xl font-bold mb-2">الخدمة السنوية</h3>
+              <p class="text-text-medium mb-4">خدمة على مدار السنة، صيانة لجهازين من اختيارك</p>
+              <div class="flex items-center gap-2">
+                <span class="badge badge-popular">الأكثر طلباً</span>
+              </div>
+            </div>
+          </div>
+          <div class="mt-6 pt-6 border-t border-border">
+            <p class="text-primary font-bold text-xl mb-2">12,000 جنيه سنوياً</p>
+            <p class="text-text-small text-text-medium">الاشتراك بيتدفع سنوياً</p>
+          </div>
+          <div class="mt-4">
+            <span class="text-text-medium block mb-2">اختر الجهاز:</span>
+            <div class="flex gap-2 flex-wrap justify-center">
+              <label class="chip" style="background: #F1F5F9; color: #1E293B; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem;">ثلاجة</label>
+              <label class="chip" style="background: #F1F5F9; color: #1E293B; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem;">غسالة</label>
+              <label class="chip" style="background: #F1F5F9; color: #1E293B; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem;">بوتاجاز</label>
+              <label class="chip" style="background: #F1F5F9; color: #1E293B; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem;">سخان</label>
+              <label class="chip" style="background: #F1F5F9; color: #1E293B; padding: 6px 12px; border-radius: 20px; font-size: 0.8rem;">ميكروويف</label>
+            </div>
+          </div>
+          <button class="btn btn-primary w-full mt-4">اطلب الآن</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-padding" style="background: var(--primary);">
+    <div class="container">
+      <div class="max-w-4xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Contact info -->
+          <div>
+            <span class="inline-block mb-4 px-4 py-2 rounded-full bg-primary text-white text-sm">معلومات التواصل</span>
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 text-white">اتصل بنا</h2>
+
+            <div class="mb-6">
+              <div class="flex items-center gap-4 mb-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--bg-white);">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.39 19.39 0 0 1-3.07-8.67A2.02 2.02 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .67 3.05 2 2 0 0 1-.45 2.38 8.08 8.08 0 0 1-2.05 1.16 8.07 8.07 0 0 1-2.87 2.53 2 2 0 0 1-1.02.08C.8 21.2 0 19.7 0 18v-3"></path>
+                </svg>
+                <div>
+                  <p class="text-white font-bold">01142414641</p>
+                  <a href="tel:01142414641" class="text-accent hover:underline">اتصل بنا</a>
+                </div>
+              </div>
+              <div class="flex items-center gap-4 mb-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--bg-white);">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.39 19.39 0 0 1-3.07-8.67A2.02 2.02 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .67 3.05 2 2 0 0 1-.45 2.38 8.08 8.08 0 0 1-2.05 1.16 8.07 8.07 0 0 1-2.87 2.53 2 2 0 0 1-1.02.08C.8 21.2 0 19.7 0 18v-3"></path>
+                </svg>
+                <div>
+                  <p class="text-white font-bold">01001159589</p>
+                  <a href="https://wa.me/201142414641" target="_blank" rel="noopener" class="text-accent hover:underline">واتساب</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mb-6">
+              <p class="text-white/80 text-sm mb-3">ساعات العمل</p>
+              <p class="text-white font-bold">من 10 صباحاً إلى 8 مساءً</p>
+              <p class="text-white/60 text-xs">التواصل في ساعات العمل فقط</p>
+            </div>
+
+            <div>
+              <p class="text-white/80 text-sm mb-3">العنوان</p>
+              <p class="text-white font-bold">شبرا الخيمة، بهتيم، بوابة 4، شارع 12 المتفرع من الشعراوي القديم</p>
+            </div>
+
+            <button id="openMapBtn" class="btn btn-primary w-full mt-6">افتح الموقع على الخريطة</button>
+          </div>
+
+          <!-- Form -->
+          <div>
+            <span class="inline-block mb-4 px-4 py-2 rounded-full bg-primary text-white text-sm">أرسل لنا رسالة</span>
+            <form id="contactForm" novalidate>
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-2">الاسم ثلاثي</label>
+                <input type="text" name="fullName" required
+                       class="w-full px-4 py-3 rounded-xl border border-white/20 bg-white/10 text-white placeholder:text-white/40 placeholder:text-sm focus:ring-2 focus:ring-primary/30 transition"
+                       placeholder="اسمك الثلاثي" minlength="3"
+                       aria-invalid="false" aria-describedby="nameError">
+                <span id="nameError" class="text-accent text-xs hidden">الرجاء إدخال الاسم الثلاثي (٣ كلمات على الأقل)</span>
+              </div>
+
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-2">العنوان</label>
+                <input type="text" name="address" required
+                       class="w-full px-4 py-3 rounded-xl border border-white/20 bg-white/10 text-white placeholder:text-white/40 placeholder:text-sm focus:ring-2 focus:ring-primary/30 transition"
+                       placeholder="عنوانك" aria-invalid="false" aria-describedby="addressError">
+                <span id="addressError" class="text-accent text-xs hidden">الرجاء إدخال عنوانك</span>
+              </div>
+
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-2">الهاتف</label>
+                <input type="tel" name="phone" required
+                       class="w-full px-4 py-3 rounded-xl border border-white/20 bg-white/10 text-white placeholder:text-white/40 placeholder:text-sm focus:ring-2 focus:ring-primary/30 transition"
+                       placeholder="01xxxxxxxxx" maxlength="11"
+                       aria-invalid="false" aria-describedby="phoneError"
+                       pattern="01[0-9]{9}">
+                <span id="phoneError" class="text-accent text-xs hidden">الرجاء إدخال رقم هاتف مصري صحيح (٠١ + ٩ أرقام)</span>
+              </div>
+
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-2">رقم تاني (اختياري)</label>
+                <input type="tel" name="phone2"
+                       class="w-full px-4 py-3 rounded-xl border border-white/20 bg-white/10 text-white placeholder:text-white/40 placeholder:text-sm focus:ring-2 focus:ring-primary/30 transition"
+                       placeholder="01xxxxxxxxx" maxlength="11"
+                       aria-invalid="false" aria-describedby="phone2Error"
+                       pattern="01[0-9]{9}">
+                <span id="phone2Error" class="text-accent text-xs hidden">رجاء إدخال رقم هاتف صحيح</span>
+              </div>
+
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-2">شكوى من الجهاز</label>
+                <textarea name="complaint" rows="4" required
+                          class="w-full px-4 py-3 rounded-xl border border-white/20 bg-white/10 text-white placeholder:text-white/40 placeholder:text-sm focus:ring-2 focus:ring-primary/30 transition resize-min"
+                          placeholder="اكتب تفاصيل العطل هنا..." aria-invalid="false" aria-describedby="complaintError"></textarea>
+                <span id="complaintError" class="text-accent text-xs hidden">الرجاء كتابة شكوى الجهاز</span>
+              </div>
+
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-2">نوع الجهاز</label>
+                <div class="grid grid-cols-2 gap-2">
+                  <label class="chip-select" style="background: var(--bg-light); color: var(--text-dark); padding: 10px; border-radius: 8;">
+                    <input type="checkbox" name="deviceType" value="ثلاجة" required>
+                    <span>ثلاجة</span>
+                  </label>
+                  <label class="chip-select" style="background: var(--bg-light); color: var(--text-dark); padding: 10px; border-radius: 8;">
+                    <input type="checkbox" name="deviceType" value="غسالة">
+                    <span>غسالة</span>
+                  </label>
+                  <label class="chip-select" style="background: var(--bg-light); color: var(--text-dark); padding: 10px; border-radius: 8;">
+                    <input type="checkbox" name="deviceType" value="بوتاجاز">
+                    <span>بوتاجاز</span>
+                  </label>
+                  <label class="chip-select" style="background: var(--bg-light); color: var(--text-dark); padding: 10px; border-radius: 8;">
+                    <input type="checkbox" name="deviceType" value="ميكروويف">
+                    <span>ميكروويف</span>
+                  </label>
+                </div>
+                <span id="deviceTypeError" class="text-accent text-xs hidden">الرجاء اختيار نوع الجهاز</span>
+              </div>
+
+              <div class="mb-6">
+                <label class="block text-sm font-medium mb-2">صورة للجهاز (اختياري)</label>
+                <input type="file" name="deviceImage" accept="image/*"
+                       class="w-full px-4 py-3 rounded-xl border border-white/20 bg-white/10 text-white placeholder:text-white/40 placeholder:text-sm focus:ring-2 focus:ring-primary/30 transition"
+                       aria-invalid="false">
+                <span class="text-accent text-xs">الصورة ستُضَغَّر تلقائياً (الحد الأقصى ١٢٨٠ بيكسل)</span>
+              </div>
+
+              <!-- Honeypot -->
+              <input type="text" name="bot-field" style="position: absolute; left: -9999px;">
+
+              <button type="submit" class="btn btn-primary w-full">اطلف الرسالة</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Button -->
+  <div id="floatingBtn" class="fixed bottom-6 right-6 z-50">
+    <div class="w-14 h-14 rounded-full bg-primary flex items-center justify-center" style="background: var(--accent);">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--bg-white);">
+        <path d="M19 14c1.49-1.46 1.49-3.85 0-5.32a1.5 1.5 0 0 0-1.5-1.5h-6a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 0 3h6a1.5 1.5 0 0 0 1.5-1.5z"></path>
+        <path d="M14 3v4h6v8"></path>
+        <path d="M14 3v4h6"></path>
+      </svg>
+    </div>
+    <div class="fixed bottom-14 right-6 hidden" style="display: none;">
+      <a href="tel:01142414641" class="w-12 h-12 rounded-full bg-white flex items-center justify-center" style="background: white;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--primary);">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.39 19.39 0 0 1-3.07-8.67A2.02 2.02 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .67 3.05 2 2 0 0 1-.45 2.38 8.08 8.08 0 0 1-2.05 1.16 8.07 8.07 0 0 1-2.87 2.53 2 2 0 0 1-1.02.08C.8 21.2 0 19.7 0 18v-3"></path>
+          <path d="M16 21v-2a4 4 0 0 0-4-4H4a4 4 0 0 0-4 4v2"></path>
+        </svg>
+      </a>
+      <a href="https://wa.me/201142414641" target="_blank" rel="noopener" class="w-12 h-12 rounded-full bg-primary flex items-center justify-center" style="background: var(--accent);">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--bg-white);">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.39 19.39 0 0 1-3.07-8.67A2.02 2.02 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .67 3.05 2 2 0 0 1-.45 2.38 8.08 8.08 0 0 1-2.05 1.16 8.07 8.07 0 0 1-2.87 2.53 2 2 0 0 1-1.02.08C.8 21.2 0 19.7 0 18v-3"></path>
+          <path d="M2 3h6c3 3 9 3 12 0l-3-6h-5"></path>
+          <path d="M2 12h4a16 16 0 0 1 2-6 16 16 0 0 1 2 6h4l-3 6z"></path>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Reduced motion notice -->
+  <div id="reducedMotionNotice" class="fixed bottom-8 left-1/2 transform -x-1/2 text-white text-sm hidden" style="display: none;">
+    الوضع المبسط مفعل: يعرض العرض Frame ثابت
+  </div>
+
+  <!-- Thank You Message -->
+  <div id="thankYouMessage" class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-primary text-white px-8 py-6 rounded-2xl text-center opacity-0 hidden" style="display: none;">
+    <p class="text-lg mb-2">وصلتنا رسالتك، هنتواصل معاك في ساعات العمل من 10 ص لـ 8 م</p>
+  </div>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
