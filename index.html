@@ -92,6 +92,11 @@ footer{background:#0a1a45;color:#b8c5e6;text-align:center;padding:20px;font-size
  </div>
 </div></section>
 
+<section id="videos" style="background:var(--card)"><div class="w">
+ <h2>شوف بنفسك</h2><p>شاهد كيفية الصيانة والفك في فيديوهاتنا</p>
+ <div class="g" id="video-section"></div>
+</div></section>
+
 <section id="offers" style="background:var(--card)"><div class="w">
  <h2>عروضنا</h2><p>استفد من عروضنا المميزة</p>
  <div class="g">
@@ -103,6 +108,11 @@ footer{background:#0a1a45;color:#b8c5e6;text-align:center;padding:20px;font-size
 <label><input type="checkbox" name="device" value="ميكروويف">ميكروويف</label>
 </div><a class="btn bb" style="display:block;width:100%;padding:12px 0;margin-top:auto" href="#contact">اطلب الآن</a></div>
  </div>
+</div></section>
+
+<section id="videos" style="background:var(--card)"><div class="w">
+ <h2>شوف بنفسك</h2><p>شاهد كيفية الصيانة والفك في فيديوهاتنا</p>
+ <div class="g" id="video-section"></div>
 </div></section>
 
 <section id="contact"><div class="w">
@@ -143,12 +153,30 @@ else{gsap.registerPlugin(ScrollTrigger);ScrollTrigger.create({trigger:"#hero",st
 document.querySelectorAll(".ld").forEach(function(p){var l=p.getTotalLength();gsap.set(p,{strokeDasharray:l,strokeDashoffset:l})});
 
 // Video section
-const VIDEOS=[];if(VIDEOS.length){document.getElementById("videos-section").style.display="block"}
+const VIDEOS=[
+  {src: "videos/washer.mp4", poster: "videos/washer.jpg", title: "إصلاح غسالة"},
+  {src: "videos/washer2.mp4", poster: "videos/washer2.jpg", title: "فك الغسالة"},
+  {src: "videos/washer3.mp4", poster: "videos/washer3.jpg", title: "الموتور"},
+  {src: "videos/washer4.mp4", poster: "videos/washer4.jpg", title: "الحلة الداخلية"}
+];if(VIDEOS.length){document.getElementById("videos-section").style.display="block"}
 function playVideo(i){document.querySelectorAll("#video-section .video").forEach(v=>v.pause())}
 document.querySelectorAll(".ld").forEach(function(p){var l=p.getTotalLength();gsap.set(p,{strokeDasharray:l,strokeDashoffset:l})})
 
 // Form handling
 document.getElementById("fm").onsubmit=async function(e){e.preventDefault();var n=document.getElementById("n").value.trim(),eph=document.getElementById("p").value.trim(),dt=document.querySelectorAll('#fm input[name="device"]:checked');var dtText=[];dt.forEach(function(x){dtText.push(x.value);if(dtText.length>2){alert("حد أقصى جهازين");return}});if(!n||!eph||!dtText.length||dtText.length<1){alert("اكمل البيانات");return}var phNum=eph.replace(/\D/g,"");if(phNum.length<10){alert("رقم موبايل صحيح");return}var bot=document.getElementsByName("bot-field")[0];if(bot.value.length>0){alert("اكتشتيال سبام");return}var formData=new FormData();formData.append("fullName",n);formData.append("address",document.getElementById("e").value.trim());formData.append("phone",eph);formData.append("phone2",eph);formData.append("complaint",document.getElementById("m").value.trim());formData.append("deviceType",dtText.join("، "));formData.append("deviceImage","");var success=document.getElementById("success");success.style.display="block";document.getElementById("fm").style.display="none";var waText="اسم: "+n+"، الهاتف: "+eph+"، الشكوى: "+document.getElementById("m").value.trim()+"، الأجهزة: "+dtText.join("، ");window.open("https://wa.me/201142414641?text="+encodeURIComponent(waText),"_blank")}
+
+// Video grid generation
+function generateVideoGrid(){
+  const container=document.getElementById("video-section");
+  if(!container||VIDEOS.length===0){container.style.display="none";return}
+  VIDEOS.forEach((vid,i)==>{
+    const card=document.createElement("div");
+    card.className="card";
+    card.innerHTML=`<video class="video" playsinline preload="metadata" poster="${vid.poster}"><source src="${vid.src}" type="video/mp4"></video><div class="video-title">${vid.title}</div>`;
+    container.appendChild(card);
+  });
+}
+generateVideoGrid();
 
 // Device chips selection logic
 var selectedDevices=[];document.querySelectorAll('#fm input[name="device"]').forEach(function(cb){cb.onchange=function(){selectedDevices=[];document.querySelectorAll('#fm input[name="device"]:checked').forEach(function(c){selectedDevices.push(c.value)});if(selectedDevices.length>2){alert("اختر جهازين فقط");this.checked=false}})}
